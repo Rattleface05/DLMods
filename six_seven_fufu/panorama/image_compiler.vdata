@@ -3,10 +3,9 @@
     generic_data_type = "panorama_image_list"
     image_list =
     [
-        panorama:"file://{images}/heroes/madgearu.png",
-        panorama:"file://{images}/heroes/madgearu_crit.png",
-        panorama:"file://{images}/heroes/madgearu_gloat.png",
-        panorama:"file://{images}/heroes/madgearu_vertical.png",
-        panorama:"file://{images}/heroes/archer_vertical.psd",
+        panorama:"file://{images}/heroes/engineer_card.psd",
+        panorama:"file://{images}/heroes/engineer_card_critical.psd",
+        panorama:"file://{images}/heroes/engineer_card_gloat.psd",
+        panorama:"file://{images}/heroes/engineer_vertical.psd",
     ]
 }
